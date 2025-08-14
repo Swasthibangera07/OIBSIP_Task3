@@ -1,0 +1,113 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #2e003e;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.converter {
+  background: linear-gradient(135deg, #6a0572, #ab83a1);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 105, 180, 0.4);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  margin: 15px 0;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  box-sizing: border-box;
+}
+
+.radio-group {
+  display: flex;
+  justify-content: space-around;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+
+.radio-group label {
+  font-size: 14px;
+  padding: 5px;
+  margin: 5px;
+}
+
+button {
+  background-color: #ff66cc;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+button:hover {
+  background-color: #e60073;
+}
+
+.reset-btn {
+  background-color: #cccccc;
+  color: #2e003e;
+}
+
+.reset-btn:hover {
+  background-color: #aaaaaa;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 20px;
+  background-color: #fff;
+  color: #2e003e;
+  padding: 15px;
+  border-radius: 10px;
+  font-weight: bold;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+#result.show {
+  opacity: 1;
+}
+
+/* 🌐 Mobile Responsive */
+@media screen and (max-width: 480px) {
+  .converter {
+    padding: 20px;
+  }
+
+  input[type="number"],
+  button {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  .radio-group {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .radio-group label {
+    width: 100%;
+    text-align: center;
+  }
+
+  #result {
+    font-size: 18px;
+  }
+}

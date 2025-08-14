@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fancy Temperature Converter</title>
+  <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+  <div class="converter">
+    <h2>🌡️ Temperature Converter</h2>
+
+    <input type="number" id="tempInput" placeholder="Enter temperature">
+
+    <div class="radio-group">
+      <label><input type="radio" name="unitFrom" value="celsius" checked> Celsius (°C)</label>
+      <label><input type="radio" name="unitFrom" value="fahrenheit"> Fahrenheit (°F)</label>
+      <label><input type="radio" name="unitFrom" value="kelvin"> Kelvin (K)</label>
+    </div>
+
+    <div class="radio-group">
+      <label><input type="radio" name="unitTo" value="celsius"> Celsius (°C)</label>
+      <label><input type="radio" name="unitTo" value="fahrenheit" checked> Fahrenheit (°F)</label>
+      <label><input type="radio" name="unitTo" value="kelvin"> Kelvin (K)</label>
+    </div>
+
+    <button onclick="convertTemperature()">💫 Convert</button>
+    <button onclick="resetForm()" class="reset-btn">🔄 Reset</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
